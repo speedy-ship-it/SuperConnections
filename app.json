@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "SuperConnections",
+    "slug": "super-connections",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.superconnections.app"
+    },
+    "android": {
+      "package": "com.superconnections.app"
+    },
+    "web": {}
+  }
+}
